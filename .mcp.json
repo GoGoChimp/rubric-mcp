@@ -1,0 +1,1 @@
+{ "mcpServers": { "rubric": { "type": "http", "url": "https://rubric.gogochimp.com/api/mcp", "headers": { "Authorization": "Bearer ${RUBRIC_API_KEY}" } } } }
